@@ -1,0 +1,41 @@
+{
+  "name": "lovable-to-wordpress",
+  "version": "1.0.0",
+  "description": "Convert Lovable, Bolt, v0, Framer or static HTML pages into clean, installable WordPress theme .zip archives via LocaFact WPExport.",
+  "type": "module",
+  "bin": {
+    "lovable-to-wp": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "lovable-to-wordpress",
+    "bolt-to-wordpress",
+    "v0-to-wordpress",
+    "html-to-wordpress-theme",
+    "wordpress",
+    "wordpress-theme",
+    "static-html",
+    "cli",
+    "locafact"
+  ],
+  "homepage": "https://locafact.com/3",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/applecore2002-sketch/lovable-to-wordpress.git"
+  },
+  "bugs": {
+    "url": "https://github.com/applecore2002-sketch/lovable-to-wordpress/issues"
+  },
+  "author": "applecore2002-sketch",
+  "license": "MIT"
+}
